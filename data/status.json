@@ -1,19 +1,19 @@
 {
  "fama": {
-  "last_attempt": "2026-12-16T12:45:41+08:00",
-  "last_success": "2026-12-16T12:45:41+08:00",
+  "last_attempt": "2026-12-16T13:17:46+08:00",
+  "last_success": "2026-12-16T13:17:46+08:00",
   "note": "",
   "ok": true
  },
  "mpob": {
-  "last_attempt": "2026-12-16T12:44:39+08:00",
-  "last_success": "2026-12-16T12:44:39+08:00",
+  "last_attempt": "2026-12-16T13:16:43+08:00",
+  "last_success": "2026-12-16T13:16:43+08:00",
   "note": "",
   "ok": true
  },
  "pricecatcher": {
-  "last_attempt": "2026-12-16T12:45:46+08:00",
-  "last_success": "2026-12-16T12:45:46+08:00",
+  "last_attempt": "2026-12-16T13:17:51+08:00",
+  "last_success": "2026-12-16T13:17:51+08:00",
   "note": "",
   "ok": true
  }
