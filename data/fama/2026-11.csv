@@ -27949,6 +27949,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Borong,SABAH,PENAMPANG,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,5.0,1
 2026-11-24,Borong,SABAH,PENAMPANG,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-24,Borong,SABAH,PENAMPANG,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
+2026-11-24,Borong,SABAH,PENAMPANG,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Borong,SABAH,PENAMPANG,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,3.0,1
 2026-11-24,Borong,SABAH,PENAMPANG,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-24,Borong,SABAH,PENAMPANG,DAUN SUP (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
@@ -28171,6 +28172,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,3.15,2
 2026-11-24,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.5,2
 2026-11-24,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,1.8433,3
+2026-11-24,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-24,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-24,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-24,Borong,W.P. LABUAN,LABUAN,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -29677,6 +29679,9 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Runcit,PULAU PINANG,SEBERANG PERAI UTARA,TEMBIKAI MERAH TANPA BIJI,F.A.Q,Kilogram,Buah-Buahan,4.0,2
 2026-11-24,Runcit,SABAH,KINABATANGAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,14.0,1
 2026-11-24,Runcit,SABAH,KINABATANGAN,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,9.0,1
+2026-11-24,Runcit,SABAH,KINABATANGAN,BAWANG BESAR MERAH (IMPORT),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
+2026-11-24,Runcit,SABAH,KINABATANGAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,13.0,1
+2026-11-24,Runcit,SABAH,KINABATANGAN,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Runcit,SABAH,KINABATANGAN,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,5.0,1
 2026-11-24,Runcit,SABAH,KINABATANGAN,CILI MERAH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,11.0,1
 2026-11-24,Runcit,SABAH,KINABATANGAN,CILI MERAH (THAILAND),F.A.Q,Kilogram,Sayur-Sayuran,9.0,1
@@ -29710,9 +29715,12 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Runcit,SABAH,KOTA BELUD,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,3.0,2
 2026-11-24,Runcit,SABAH,KOTA BELUD,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,9.25,2
 2026-11-24,Runcit,SABAH,KOTA BELUD,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
+2026-11-24,Runcit,SABAH,KOTA KINABALU,AYAM PROSES SUPER,F.A.Q,Kilogram,Ternakan,12.5,1
+2026-11-24,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
+2026-11-24,Runcit,SABAH,KOTA KINABALU,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,4.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-24,Runcit,SABAH,KOTA KINABALU,KACANG PANJANG HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -29740,8 +29748,10 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Runcit,SABAH,KUDAT,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,4.0,2
 2026-11-24,Runcit,SABAH,PAPAR,AYAM PROSES SUPER,F.A.Q,Kilogram,Ternakan,12.8,2
 2026-11-24,Runcit,SABAH,PAPAR,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
+2026-11-24,Runcit,SABAH,PAPAR,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-24,Runcit,SABAH,PAPAR,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-24,Runcit,SABAH,PAPAR,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
+2026-11-24,Runcit,SABAH,PAPAR,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Runcit,SABAH,PAPAR,CILI HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,18.0,1
 2026-11-24,Runcit,SABAH,PAPAR,CILI MERAH MINYAK,F.A.Q,Kilogram,Sayur-Sayuran,18.0,1
 2026-11-24,Runcit,SABAH,PAPAR,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,17.0,1
@@ -29787,6 +29797,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-24,Runcit,SABAH,SANDAKAN,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,5.0,2
 2026-11-24,Runcit,SABAH,TAWAU,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-24,Runcit,SABAH,TAWAU,BAWANG BESAR MERAH (IMPORT),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
+2026-11-24,Runcit,SABAH,TAWAU,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Runcit,SABAH,TAWAU,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-24,Runcit,SABAH,TAWAU,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
 2026-11-24,Runcit,SABAH,TAWAU,CILI HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,15.0,1
@@ -30765,6 +30776,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-25,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TERUNG PANJANG / PEPARU (TANAH RENDAH),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
 2026-11-25,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,2.5,1
 2026-11-25,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.5,1
+2026-11-25,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-25,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-25,Borong,W.P. LABUAN,LABUAN,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-25,Borong,W.P. LABUAN,LABUAN,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
@@ -31571,6 +31583,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-26,Borong,SABAH,PENAMPANG,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,5.0,1
 2026-11-26,Borong,SABAH,PENAMPANG,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-26,Borong,SABAH,PENAMPANG,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
+2026-11-26,Borong,SABAH,PENAMPANG,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-26,Borong,SABAH,PENAMPANG,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,3.0,1
 2026-11-26,Borong,SABAH,PENAMPANG,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-26,Borong,SABAH,PENAMPANG,DAUN SUP (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
@@ -31793,6 +31806,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-26,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,2.7333,3
 2026-11-26,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.5,3
 2026-11-26,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,1.875,2
+2026-11-26,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-26,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-26,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-26,Borong,W.P. LABUAN,LABUAN,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -33351,9 +33365,12 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-26,Runcit,SABAH,KOTA BELUD,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,3.0,2
 2026-11-26,Runcit,SABAH,KOTA BELUD,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,9.25,2
 2026-11-26,Runcit,SABAH,KOTA BELUD,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
+2026-11-26,Runcit,SABAH,KOTA KINABALU,AYAM PROSES SUPER,F.A.Q,Kilogram,Ternakan,12.5,1
+2026-11-26,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
+2026-11-26,Runcit,SABAH,KOTA KINABALU,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,4.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-26,Runcit,SABAH,KOTA KINABALU,KACANG PANJANG HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -33410,6 +33427,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-26,Runcit,SABAH,TAWAU,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,13.5,1
 2026-11-26,Runcit,SABAH,TAWAU,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-26,Runcit,SABAH,TAWAU,BAWANG BESAR MERAH (IMPORT),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
+2026-11-26,Runcit,SABAH,TAWAU,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-26,Runcit,SABAH,TAWAU,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-26,Runcit,SABAH,TAWAU,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
 2026-11-26,Runcit,SABAH,TAWAU,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,5.0,1
@@ -34317,6 +34335,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-27,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TERUNG PANJANG / PEPARU (TANAH RENDAH),F.A.Q,Kilogram,Sayur-Sayuran,5.5,2
 2026-11-27,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,2.85,2
 2026-11-27,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.25,2
+2026-11-27,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-27,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-27,Borong,W.P. LABUAN,LABUAN,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-27,Borong,W.P. LABUAN,LABUAN,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
@@ -35005,6 +35024,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-28,Borong,SABAH,PENAMPANG,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,5.0,1
 2026-11-28,Borong,SABAH,PENAMPANG,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
 2026-11-28,Borong,SABAH,PENAMPANG,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
+2026-11-28,Borong,SABAH,PENAMPANG,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-28,Borong,SABAH,PENAMPANG,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,4.0,1
 2026-11-28,Borong,SABAH,PENAMPANG,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,3.0,1
 2026-11-28,Borong,SABAH,PENAMPANG,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,8.0,1
@@ -35229,6 +35249,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-28,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,2.85,2
 2026-11-28,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.1667,3
 2026-11-28,Borong,W.P. KUALA LUMPUR,KUALA LUMPUR,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,1.875,2
+2026-11-28,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-28,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-28,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-28,Borong,W.P. LABUAN,LABUAN,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -35813,9 +35834,12 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-28,Runcit,PULAU PINANG,SEBERANG PERAI TENGAH,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,6.0,2
 2026-11-28,Runcit,PULAU PINANG,SEBERANG PERAI TENGAH,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,8.6667,3
 2026-11-28,Runcit,PULAU PINANG,SEBERANG PERAI TENGAH,UBI KENTANG HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,3.75,2
+2026-11-28,Runcit,SABAH,KOTA KINABALU,AYAM PROSES SUPER,F.A.Q,Kilogram,Ternakan,12.5,1
+2026-11-28,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR KUNING / HOLLAND,F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH / KECIL (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,10.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,BAWANG MERAH ROSE,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
+2026-11-28,Runcit,SABAH,KOTA KINABALU,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,BETIK SEKAKI,F.A.Q,Kilogram,Buah-Buahan,4.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,DAUN BAWANG,F.A.Q,Kilogram,Sayur-Sayuran,12.0,1
 2026-11-28,Runcit,SABAH,KOTA KINABALU,KACANG PANJANG HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
@@ -36332,6 +36356,7 @@ tarikh,peringkat,negeri,daerah,varieti,gred,unit,kategori,harga,n
 2026-11-30,Borong,TERENGGANU,KUALA TERENGGANU,TERUNG PANJANG / PEPARU (TANAH RENDAH),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
 2026-11-30,Borong,TERENGGANU,KUALA TERENGGANU,TIMUN HIJAU,F.A.Q,Kilogram,Sayur-Sayuran,4.0,1
 2026-11-30,Borong,TERENGGANU,KUALA TERENGGANU,TOMATO (TANAH TINGGI),F.A.Q,Kilogram,Sayur-Sayuran,6.0,1
+2026-11-30,Borong,W.P. LABUAN,LABUAN,AYAM PROSES STANDARD,F.A.Q,Kilogram,Ternakan,11.0,1
 2026-11-30,Borong,W.P. LABUAN,LABUAN,BAWANG BESAR MERAH (INDIA),F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
 2026-11-30,Borong,W.P. LABUAN,LABUAN,BAWANG PUTIH (CHINA),F.A.Q,Kilogram,Sayur-Sayuran,7.0,1
 2026-11-30,Borong,W.P. LABUAN,LABUAN,BAYAM,F.A.Q,Kilogram,Sayur-Sayuran,3.5,1
