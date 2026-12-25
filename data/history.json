@@ -2068,5 +2068,29 @@
   "note": "",
   "run": "51820037882",
   "trigger": "auto"
+ },
+ {
+  "source": "mpob",
+  "time": "2026-12-26T01:56:25+08:00",
+  "ok": false,
+  "note": "exit 1",
+  "run": "51825265744",
+  "trigger": "auto"
+ },
+ {
+  "source": "fama",
+  "time": "2026-12-26T01:57:18+08:00",
+  "ok": true,
+  "note": "",
+  "run": "51825265744",
+  "trigger": "auto"
+ },
+ {
+  "source": "pricecatcher",
+  "time": "2026-12-26T01:57:22+08:00",
+  "ok": true,
+  "note": "",
+  "run": "51825265744",
+  "trigger": "auto"
  }
 ]
